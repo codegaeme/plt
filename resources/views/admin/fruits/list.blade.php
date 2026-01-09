@@ -113,6 +113,7 @@
                                             @endforeach
 
                                         </tbody>
+                                        {{ $listFruit->links() }}
                                     </table>
                                 </div>
                             </div>

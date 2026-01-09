@@ -64,40 +64,34 @@
                                     <ul class="nav-second-level">
                                         <li>
                                             <a class='tp-link' href='{{ route('admins.fruits.index') }}'>List Fruit</a>
-                                            <a class='tp-link' href='{{ route('admins.fruits.create') }}'>Crete Fruit</a>
-                                        </li>
 
+                                        </li>
+                                        <li>
+                                                <a class='tp-link' href='{{ route('admins.fruits.create') }}'>Crete Fruit</a>
+                                        </li>
                                     </ul>
                                 </div>
                             </li>
-{{--
-                            <li>
+
+                          <li>
                                 <a href="#sidebarError" data-bs-toggle="collapse">
                                     <i data-feather="alert-octagon"></i>
-                                    <span> Error Pages </span>
+                                    <span> Attribute </span>
                                     <span class="menu-arrow"></span>
                                 </a>
                                 <div class="collapse" id="sidebarError">
                                     <ul class="nav-second-level">
                                         <li>
-                                            <a class='tp-link' href='error-404.html'>Error 404</a>
+                                            <a class='tp-link' href='{{ route('admins.att.index') }}'>List Attribute</a>
                                         </li>
                                         <li>
-                                            <a class='tp-link' href='error-500.html'>Error 500</a>
+                                            <a class='tp-link' href='{{ route('admins.att.create') }}'>Create Attribute</a>
                                         </li>
-                                        <li>
-                                            <a class='tp-link' href='error-503.html'>Error 503</a>
-                                        </li>
-                                        <li>
-                                            <a class='tp-link' href='error-429.html'>Error 429</a>
-                                        </li>
-                                        <li>
-                                            <a class='tp-link' href='offline-page.html'>Offline Page</a>
-                                        </li>
+
                                     </ul>
                                 </div>
                             </li>
-
+  {{--
                             <li>
                                 <a href="#sidebarExpages" data-bs-toggle="collapse">
                                     <i data-feather="file-text"></i>

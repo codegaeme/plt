@@ -63,7 +63,7 @@
                                                         <strong>Tên Nông sản:</strong> {{ $fruit->name }}
                                                     </li>
                                                     <li class="list-group-item">
-                                                        <strong>Giá Nông sản/g:</strong> {{ $fruit->price }} xu/g
+                                                        <strong>Giá Nông sản / g:</strong> {{ $fruit->price }} xu/ g
                                                     </li>
                                                     <li class="list-group-item">
                                                         <strong>Trạng thái:</strong>

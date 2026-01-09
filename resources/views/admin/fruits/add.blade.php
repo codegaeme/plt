@@ -178,13 +178,14 @@
                                         @csrf
                                         <div class="mt-3">
                                             <label for="fruit_image_input">Name</label>
-                                            <input type="text" class="form-control" id="fruit_name_input" name="name" placeholder="Tên của nông sản ...">
+                                            <input type="text" class="form-control" id="fruit_name_input" name="name"
+                                                placeholder="Tên của nông sản ...">
                                             <span id="span_name"></span>
                                         </div>
                                         <div class="mt-3">
                                             <label for="fruit_price_input">Price</label>
-                                            <input type="number" class="form-control" id="fruit_price_input"
-                                                name="price" placeholder="Giá nông sản trên 1g...">
+                                            <input type="number" class="form-control" id="fruit_price_input" name="price"
+                                                placeholder="Giá nông sản trên 1g...">
                                             <span id="span_price"></span>
                                         </div>
                                         <div class="mt-3">
